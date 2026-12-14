@@ -1,0 +1,258 @@
+{
+  "fixed": {
+    "min_iou": 0.6,
+    "min_score": 0.55,
+    "kept": 439,
+    "retention_rate": 0.6859375,
+    "clean_precision_kept": 1.0,
+    "dirty_rejection_recall": 1.0,
+    "kept_in_audit": 41
+  },
+  "best_feasible": {
+    "min_iou": 0.3,
+    "min_score": 0.3,
+    "kept": 439,
+    "retention_rate": 0.6859375,
+    "clean_precision_kept": 1.0,
+    "dirty_rejection_recall": 1.0,
+    "kept_in_audit": 41
+  },
+  "grid": [
+    {
+      "min_iou": 0.3,
+      "min_score": 0.3,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.3,
+      "min_score": 0.4,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.3,
+      "min_score": 0.5,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.3,
+      "min_score": 0.55,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.3,
+      "min_score": 0.65,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.4,
+      "min_score": 0.3,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.4,
+      "min_score": 0.4,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.4,
+      "min_score": 0.5,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.4,
+      "min_score": 0.55,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.4,
+      "min_score": 0.65,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.5,
+      "min_score": 0.3,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.5,
+      "min_score": 0.4,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.5,
+      "min_score": 0.5,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.5,
+      "min_score": 0.55,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.5,
+      "min_score": 0.65,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.6,
+      "min_score": 0.3,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.6,
+      "min_score": 0.4,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.6,
+      "min_score": 0.5,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.6,
+      "min_score": 0.55,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.6,
+      "min_score": 0.65,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.7,
+      "min_score": 0.3,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.7,
+      "min_score": 0.4,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.7,
+      "min_score": 0.5,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.7,
+      "min_score": 0.55,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    },
+    {
+      "min_iou": 0.7,
+      "min_score": 0.65,
+      "kept": 439,
+      "retention_rate": 0.6859375,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "kept_in_audit": 41
+    }
+  ],
+  "cp5_fixed": {
+    "alpha": 0.3,
+    "night_rain_recall": 0.9333333333333333,
+    "gen_curated": 319
+  },
+  "cp5_best": {
+    "alpha": 0.3,
+    "night_rain_recall": 0.9333333333333333,
+    "gen_curated": 319,
+    "delta_night_rain_recall_vs_fixed": 0.0
+  }
+}

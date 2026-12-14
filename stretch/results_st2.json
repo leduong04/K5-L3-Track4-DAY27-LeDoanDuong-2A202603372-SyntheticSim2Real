@@ -1,0 +1,310 @@
+{
+  "pool_size": 726,
+  "half_size": 363,
+  "hard_mining_50pct": [
+    {
+      "alpha": 0.0,
+      "night_rain_recall": 0.43333333333333335,
+      "day_clear_f1": 0.9888888888888889,
+      "macro_recall": 0.8305555555555555
+    },
+    {
+      "alpha": 0.1,
+      "night_rain_recall": 0.75,
+      "day_clear_f1": 0.9723756906077348,
+      "macro_recall": 0.9166666666666666
+    },
+    {
+      "alpha": 0.2,
+      "night_rain_recall": 0.85,
+      "day_clear_f1": 0.9723756906077348,
+      "macro_recall": 0.9416666666666667
+    },
+    {
+      "alpha": 0.3,
+      "night_rain_recall": 0.9,
+      "day_clear_f1": 0.9617486338797814,
+      "macro_recall": 0.9291666666666666
+    },
+    {
+      "alpha": 0.45,
+      "night_rain_recall": 0.9333333333333333,
+      "day_clear_f1": 0.9619565217391305,
+      "macro_recall": 0.9305555555555556
+    },
+    {
+      "alpha": 0.65,
+      "night_rain_recall": 0.9333333333333333,
+      "day_clear_f1": 0.9433962264150944,
+      "macro_recall": 0.9277777777777778
+    }
+  ],
+  "random_50pct_mean_5seeds": [
+    {
+      "alpha": 0.0,
+      "night_rain_recall": 0.4333333333333334,
+      "day_clear_f1": 0.9888888888888889,
+      "macro_recall": 0.8305555555555555
+    },
+    {
+      "alpha": 0.1,
+      "night_rain_recall": 0.79,
+      "day_clear_f1": 0.9746404273777453,
+      "macro_recall": 0.9277777777777777
+    },
+    {
+      "alpha": 0.2,
+      "night_rain_recall": 0.9099999999999999,
+      "day_clear_f1": 0.9677517355178239,
+      "macro_recall": 0.9380555555555554
+    },
+    {
+      "alpha": 0.3,
+      "night_rain_recall": 0.9333333333333333,
+      "day_clear_f1": 0.9587868409236384,
+      "macro_recall": 0.9386111111111111
+    },
+    {
+      "alpha": 0.45,
+      "night_rain_recall": 0.9366666666666668,
+      "day_clear_f1": 0.9498151097500889,
+      "macro_recall": 0.9383333333333332
+    },
+    {
+      "alpha": 0.65,
+      "night_rain_recall": 0.9533333333333334,
+      "day_clear_f1": 0.9113917402476606,
+      "macro_recall": 0.9336111111111111
+    }
+  ],
+  "random_50pct_by_seed": [
+    [
+      {
+        "alpha": 0.0,
+        "night_rain_recall": 0.43333333333333335,
+        "day_clear_f1": 0.9888888888888889,
+        "macro_recall": 0.8305555555555555
+      },
+      {
+        "alpha": 0.1,
+        "night_rain_recall": 0.8,
+        "day_clear_f1": 0.9723756906077348,
+        "macro_recall": 0.9291666666666667
+      },
+      {
+        "alpha": 0.2,
+        "night_rain_recall": 0.9166666666666666,
+        "day_clear_f1": 0.96986301369863,
+        "macro_recall": 0.9430555555555555
+      },
+      {
+        "alpha": 0.3,
+        "night_rain_recall": 0.9333333333333333,
+        "day_clear_f1": 0.9567567567567566,
+        "macro_recall": 0.9388888888888889
+      },
+      {
+        "alpha": 0.45,
+        "night_rain_recall": 0.9333333333333333,
+        "day_clear_f1": 0.948509485094851,
+        "macro_recall": 0.9361111111111111
+      },
+      {
+        "alpha": 0.65,
+        "night_rain_recall": 0.95,
+        "day_clear_f1": 0.9086021505376345,
+        "macro_recall": 0.9236111111111112
+      }
+    ],
+    [
+      {
+        "alpha": 0.0,
+        "night_rain_recall": 0.43333333333333335,
+        "day_clear_f1": 0.9888888888888889,
+        "macro_recall": 0.8305555555555555
+      },
+      {
+        "alpha": 0.1,
+        "night_rain_recall": 0.8,
+        "day_clear_f1": 0.9752066115702478,
+        "macro_recall": 0.9305555555555556
+      },
+      {
+        "alpha": 0.2,
+        "night_rain_recall": 0.9,
+        "day_clear_f1": 0.96986301369863,
+        "macro_recall": 0.9305555555555555
+      },
+      {
+        "alpha": 0.3,
+        "night_rain_recall": 0.9333333333333333,
+        "day_clear_f1": 0.9619565217391305,
+        "macro_recall": 0.9388888888888889
+      },
+      {
+        "alpha": 0.45,
+        "night_rain_recall": 0.9333333333333333,
+        "day_clear_f1": 0.9516129032258064,
+        "macro_recall": 0.9388888888888889
+      },
+      {
+        "alpha": 0.65,
+        "night_rain_recall": 0.9666666666666667,
+        "day_clear_f1": 0.9090909090909091,
+        "macro_recall": 0.9375
+      }
+    ],
+    [
+      {
+        "alpha": 0.0,
+        "night_rain_recall": 0.43333333333333335,
+        "day_clear_f1": 0.9888888888888889,
+        "macro_recall": 0.8305555555555555
+      },
+      {
+        "alpha": 0.1,
+        "night_rain_recall": 0.8,
+        "day_clear_f1": 0.9752066115702478,
+        "macro_recall": 0.9305555555555556
+      },
+      {
+        "alpha": 0.2,
+        "night_rain_recall": 0.9166666666666666,
+        "day_clear_f1": 0.9619565217391305,
+        "macro_recall": 0.9430555555555555
+      },
+      {
+        "alpha": 0.3,
+        "night_rain_recall": 0.9333333333333333,
+        "day_clear_f1": 0.9593495934959351,
+        "macro_recall": 0.9388888888888889
+      },
+      {
+        "alpha": 0.45,
+        "night_rain_recall": 0.9333333333333333,
+        "day_clear_f1": 0.9487870619946092,
+        "macro_recall": 0.9375
+      },
+      {
+        "alpha": 0.65,
+        "night_rain_recall": 0.95,
+        "day_clear_f1": 0.9061662198391421,
+        "macro_recall": 0.9319444444444445
+      }
+    ],
+    [
+      {
+        "alpha": 0.0,
+        "night_rain_recall": 0.43333333333333335,
+        "day_clear_f1": 0.9888888888888889,
+        "macro_recall": 0.8305555555555555
+      },
+      {
+        "alpha": 0.1,
+        "night_rain_recall": 0.8,
+        "day_clear_f1": 0.9752066115702478,
+        "macro_recall": 0.9305555555555556
+      },
+      {
+        "alpha": 0.2,
+        "night_rain_recall": 0.9166666666666666,
+        "day_clear_f1": 0.9672131147540983,
+        "macro_recall": 0.9430555555555555
+      },
+      {
+        "alpha": 0.3,
+        "night_rain_recall": 0.9333333333333333,
+        "day_clear_f1": 0.9565217391304347,
+        "macro_recall": 0.9375
+      },
+      {
+        "alpha": 0.45,
+        "night_rain_recall": 0.9333333333333333,
+        "day_clear_f1": 0.946236559139785,
+        "macro_recall": 0.9375
+      },
+      {
+        "alpha": 0.65,
+        "night_rain_recall": 0.95,
+        "day_clear_f1": 0.9182058047493403,
+        "macro_recall": 0.9388888888888889
+      }
+    ],
+    [
+      {
+        "alpha": 0.0,
+        "night_rain_recall": 0.43333333333333335,
+        "day_clear_f1": 0.9888888888888889,
+        "macro_recall": 0.8305555555555555
+      },
+      {
+        "alpha": 0.1,
+        "night_rain_recall": 0.75,
+        "day_clear_f1": 0.9752066115702478,
+        "macro_recall": 0.9180555555555555
+      },
+      {
+        "alpha": 0.2,
+        "night_rain_recall": 0.9,
+        "day_clear_f1": 0.96986301369863,
+        "macro_recall": 0.9305555555555555
+      },
+      {
+        "alpha": 0.3,
+        "night_rain_recall": 0.9333333333333333,
+        "day_clear_f1": 0.9593495934959351,
+        "macro_recall": 0.9388888888888889
+      },
+      {
+        "alpha": 0.45,
+        "night_rain_recall": 0.95,
+        "day_clear_f1": 0.9539295392953928,
+        "macro_recall": 0.9416666666666667
+      },
+      {
+        "alpha": 0.65,
+        "night_rain_recall": 0.95,
+        "day_clear_f1": 0.9148936170212767,
+        "macro_recall": 0.9361111111111111
+      }
+    ]
+  ],
+  "full_pool_reference": [
+    {
+      "alpha": 0.0,
+      "night_rain_recall": 0.43333333333333335,
+      "day_clear_f1": 0.9888888888888889,
+      "macro_recall": 0.8305555555555555
+    },
+    {
+      "alpha": 0.1,
+      "night_rain_recall": 0.8,
+      "day_clear_f1": 0.9752066115702478,
+      "macro_recall": 0.9305555555555556
+    },
+    {
+      "alpha": 0.2,
+      "night_rain_recall": 0.9,
+      "day_clear_f1": 0.96986301369863,
+      "macro_recall": 0.9388888888888889
+    },
+    {
+      "alpha": 0.3,
+      "night_rain_recall": 0.9333333333333333,
+      "day_clear_f1": 0.9593495934959351,
+      "macro_recall": 0.9388888888888889
+    },
+    {
+      "alpha": 0.45,
+      "night_rain_recall": 0.9333333333333333,
+      "day_clear_f1": 0.9513513513513514,
+      "macro_recall": 0.9375
+    },
+    {
+      "alpha": 0.65,
+      "night_rain_recall": 0.95,
+      "day_clear_f1": 0.9090909090909091,
+      "macro_recall": 0.9333333333333333
+    }
+  ]
+}
